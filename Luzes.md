@@ -2,31 +2,31 @@
 
 ### Forma 1
 
-![alt](url)
+![DirectionalLight1](url)
 
-  Desc.
+  Esta primeira forma mostra a Directional Light sendo usada nas configurações padrão do Unity, que é gerada quando um novo projeto é criado. A área está, em geral, bem iluminada, apresentando sombras na direção oposta da luz. A Directional Light está posicionada na parte de cima da cena, simulando um Sol para o cenário.
 
 ## Directional Light !
 
 ### Forma 2
 
-![alt](url)
+![DirectionalLight2](url)
 
-  Desc.
+  Esta segunda forma apresenta a mesma luz, na mesma intensidade, porém, posicionada na lateral da cena e com uma cor avermelhada. A cena agora possuí poucas sombras e um tom mais alaranjado/avermelhado, se assemelhando com um pôr do sol.
 
 ## Point Light !
 
 ### Forma 1
 
-![alt](url)
+![PointLight1](url)
 
-  Desc.
+  Para esta forma de luz, foi adicionado um asset de fogueira e uma Point Light foi colocada sobre ela, simulando sua luz natural. Ela ilumina um pouco sua área ao redor, mas não o suficiente para cobrir todo o cenário. Ela tem uma cor levemente amarela e uma intensidade média. 
 
 ## Point Light 
 
 ### Forma 2
 
-![alt](url)
+![PointLight2](url)
 
   Desc.
 
@@ -34,31 +34,16 @@
 
 ### Forma 1
 
-![alt](url)
+![SpotLight1](url)
 
-  Desc.
+  Para fins de demonstração, um asset de ovni para simular a saída da luz. Nesta forma de luz, ela é contida em um espaço simulando um holofote. Ela fica concentrada em um espaço e iluminando um pouco seus arredores. Ela possuí uma cor verde, e uma intensidade de 10000. Ela também está posicionada para baixo, em cima do cenário.
 
 ## Spot Light
 
 ### Forma 2
 
-![alt](url)
+![SpotLight2](url)
 
-  Desc.
+  Nesta forma, outras duas Spot Lights foram adicionadas, 
 
-## Area Light
-
-### Forma 1
-
-![alt](url)
-
-  Desc.
-
-## Area Light
-
-### Forma 2
-
-![alt](url)
-
-  Desc.
 
