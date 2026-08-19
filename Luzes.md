@@ -4,7 +4,7 @@
 
 ![DirectionalLight1](https://github.com/LPiedemonte/Teste-Luzes-LauraJoao/blob/main/DirectionalLight1.jpeg)
 
-  Esta primeira forma mostra a Directional Light sendo usada nas configurações padrão do Unity, que é gerada quando um novo projeto é criado. A área está, em geral, bem iluminada, apresentando sombras na direção oposta da luz. A Directional Light está posicionada na parte de cima da cena, simulando um Sol para o cenário.
+  Esta primeira forma mostra a Directional Light sendo usada nas configurações padrão do Unity, que é gerada quando um novo projeto é criado. A área está, em geral, bem iluminada, apresentando sombras na direção oposta da luz. A Directional Light está posicionada na parte de cima da cena e, levemente na diagonal, simulando um Sol para o cenário.
 
 ## Directional Light !
 
