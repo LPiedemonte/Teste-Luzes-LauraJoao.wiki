@@ -20,7 +20,7 @@
 
 ![PointLight1](url)
 
-  Para esta forma de luz, foi adicionado um asset de fogueira e uma Point Light foi colocada sobre ela, simulando sua luz natural. Ela ilumina um pouco sua área ao redor, mas não o suficiente para cobrir todo o cenário. Ela tem uma cor levemente amarela e uma intensidade média. 
+  Para esta forma de luz, foi adicionado um asset de fogueira e uma Point Light foi colocada sobre ela, simulando sua luz natural. Ela ilumina um pouco sua área ao redor, mas não o suficiente para cobrir todo o cenário. Ela tem uma cor levemente amarela e uma intensidade de 1000.  
 
 ## Point Light 
 
@@ -28,7 +28,7 @@
 
 ![PointLight2](url)
 
-  Desc.
+  Nesta forma, algumas Point Lights foram espalhadas pelo cenário, com uma intensidade de 10000, mas ainda com a mesma cor amarelada. 
 
 ## Spot Light
 
@@ -44,6 +44,6 @@
 
 ![SpotLight2](url)
 
-  Nesta forma, outras duas Spot Lights foram adicionadas, 
+  Nesta forma, outras duas Spot Lights foram adicionadas, sendo respectivamente de dentro para fora, uma branca com 10000 de intensidade; uma amarela com 1000 de intensidade e uma verde com 1000 de intensidade. Foi utilizado para demonstrar como unir diferentes spots em um único feixe de luz pode gerar efeitos únicos.
 
 
